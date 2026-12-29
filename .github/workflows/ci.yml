@@ -11,7 +11,8 @@ jobs:
     name: Clojure JVM & Spec Tests
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - name: Checkout repository
+      uses: actions/checkout@v4
 
     - name: Set up Java
       uses: actions/setup-java@v4
@@ -19,24 +20,25 @@ jobs:
         distribution: 'temurin'
         java-version: '21'
 
-    - name: Set up Clojure
+    - name: Set up Clojure CLI
       uses: DeLaGuardo/setup-clojure@12.5
       with:
         cli: 1.12.0.1488
 
-    - name: Run unit & generative test suite
+    - name: Run JVM unit & generative test suite
       run: clojure -M:runner
 
   test-babashka:
     name: Babashka Fast Native Checks
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - name: Checkout repository
+      uses: actions/checkout@v4
 
     - name: Set up Babashka
-      uses: turtlequeue/setup-babashka@v1.5.0
+      uses: turtlequeue/setup-babashka@v1.7.0
       with:
-        bb-version: 1.12.196
+        babashka-version: '1.13.229'
 
     - name: Run Babashka test task
       run: bb test
