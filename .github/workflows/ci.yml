@@ -1,0 +1,42 @@
+name: CI
+
+on:
+  push:
+    branches: [ "master", "main" ]
+  pull_request:
+    branches: [ "master", "main" ]
+
+jobs:
+  test-jvm:
+    name: Clojure JVM & Spec Tests
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Java
+      uses: actions/setup-java@v4
+      with:
+        distribution: 'temurin'
+        java-version: '21'
+
+    - name: Set up Clojure
+      uses: DeLaGuardo/setup-clojure@12.5
+      with:
+        cli: 1.12.0.1488
+
+    - name: Run unit & generative test suite
+      run: clojure -M:runner
+
+  test-babashka:
+    name: Babashka Fast Native Checks
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+
+    - name: Set up Babashka
+      uses: turtlequeue/setup-babashka@v1.5.0
+      with:
+        bb-version: 1.12.196
+
+    - name: Run Babashka test task
+      run: bb test
