@@ -2,7 +2,7 @@
 
 **Grammar formalization and structures of formedness.**
 
-`phosphene/grammatica` is an open research and modeling environment devoted to the mathematical formalization of grammatical systems and the empirical investigation of the structures of *formedness* that define them. Spanning natural-language grammars, formal language theories, logical and type-theoretic calculi, constraint and optimality systems, stochastic and nonparametric Bayesian models, and neural sequence architectures, all abstractions within this repository are explicitly formulated as provisional research hypotheses designed to be tested, falsified, and refined over time.
+`phosphene/grammatica` is an open research and formal modeling environment devoted to the mathematical formalization of grammatical systems and the investigation of the structures of *formedness* that define them. Spanning natural-language grammars, formal language theories, logical and type-theoretic calculi, constraint and optimality systems, stochastic and nonparametric Bayesian models, and neural sequence architectures, the repository investigates grammars as formal deductive systems. In keeping with the foundational epistemology of deductive apparatuses (Braithwaite, Wisdom), the construction, comparison, and calibration of primitive vocabularies, inference rules, and formedness criteria constitute autonomous formal research: their tentative nature and iterative refinement are governed by internal structural adequacy, coherence, and expressive capacity, rather than premature empirical reduction.
 
 It completes the structural tetrad of the Phosphene platform alongside `phosphene/syntagma`, `phosphene/paradigma`, and `phosphene/seme`:
 
@@ -107,7 +107,7 @@ Rather than collapsing distinct grammatical traditions onto a single hierarchy, 
 
 ## 4. Methodological Principles
 
-1. **Hypothesis-Driven Research Posture:** Every formalization, carrier definition, and formedness metric is an explicit research hypothesis rather than a closed dogma. Abstractions are designed to be tested against empirical corpora, probed for boundary failures, and modified as theoretical and computational understanding evolves.
+1. **Research Stance on Deductive Apparatuses:** Every formalization, carrier definition, and formedness space is an explicitly proposed deductive apparatus. Following Braithwaite and J.O. Wisdom, the development and formalization of a deductive calculus constitutes an autonomous phase of inquiry distinct from subsequent empirical application: the tentative status of an axiomatic framework concerns its internal consistency, derivational power, and capacity to de-complect structural relations without committing to or relying upon empirical falsifiability.
 2. **Native Reproduction:** Every grammatical system is formalized using its own primitive objects, rules, and native technical lexicon ($\mathcal{L}_{	ext{nat}}$). Traditions are neither ranked nor narrated as a teleological progression.
 3. **Foundational Axiomatization:** Every modeled system is constructed directly from its explicit axioms, inference rules, and domain-specific definitions prior to cross-system comparison.
 4. **Formedness-First Analysis:** Formedness is treated as an explicit mathematical structure ($\mathbf{\Omega}_{\mathcal{G}}$) rather than a uniform boolean predicate. Both witnesses of formedness and modes of unformedness are preserved as first-class objects.
@@ -126,7 +126,7 @@ To support rigorous research and iterative refinement without sacrificing comput
 * **Sense versus Presence Decomplection:** Attributes carry sovereign global intensional identity registered under namespaced keywords (`s/def`). Open-world maps (`s/keys`) represent carrier objects without rigid class complection.
 * **Brzozowski Derivative Sequence Parsers:** Sequences of open referents are evaluated via symbolic differentiation over infinite alphabets of Turing-complete predicates (`s/cat`, `s/alt`, `s/*`), transforming grammars element-by-element without static state-table bounds.
 * **Proof-Carrying Parse Witnesses:** Conformance produces structured witness ASTs (`:witness/valid?`, `:witness/parsed`, `:witness/anatomy`) preserving native failure localizations rather than discarding insight into boolean flags.
-* **Generative Falsification:** Dual-mode property testing (`clojure.spec.test.alpha/check` and `test.check`) synthesizes separating boundary specimens to isolate structural chiasms and refine provisional abstractions.
+* **Generative Boundary Probing:** Dual-mode property testing (`clojure.spec.test.alpha/check` and `test.check`) synthesizes separating boundary specimens to probe structural chiasms, verify invariant preservation, and refine provisional abstractions.
 
 ### 5.2 Lean 4: Machine-Checked Proofs & Kernel-Verified Formedness
 * **Role:** Foundational formalization, constructive proof objects, and machine-checked metatheory.
@@ -140,7 +140,7 @@ To support rigorous research and iterative refinement without sacrificing comput
 ## 6. Comparative Analysis & Architectural Invariants
 
 ### Cross-System Operators
-When two grammatical systems $\mathcal{G}_A$ and $\mathcal{G}_B$ act over a shared empirical domain $\mathcal{X}$, comparison is strictly structural and descriptive:
+When two grammatical systems $\mathcal{G}_A$ and $\mathcal{G}_B$ act over a shared carrier domain $\mathcal{X}$, comparison is strictly structural and descriptive:
 
 1. **Weak Generative Capacity:** Comparison of accepted or positively supported string sets $L(\mathcal{G}_A)$ and $L(\mathcal{G}_B)$.
 2. **Strong Generative Capacity:** Structural correspondence or divergence between witness spaces $\mathrm{Der}_{\mathcal{G}_A}(x)$ and $\mathrm{Der}_{\mathcal{G}_B}(x)$.
