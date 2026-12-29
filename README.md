@@ -107,7 +107,8 @@ Rather than collapsing distinct grammatical traditions onto a single hierarchy, 
 
 ## 4. Methodological Principles
 
-1. **Native Reproduction:** Every grammatical system is formalized using its own primitive objects, rules, and native technical lexicon ($\mathcal{L}_{\text{nat}}$). Traditions are neither ranked nor narrated as a teleological progression.
+1. **Hypothesis-Driven Research Posture:** Every formalization, carrier definition, and formedness metric is an explicit research hypothesis rather than a closed dogma. Abstractions are designed to be tested against empirical corpora, probed for boundary failures, and modified as theoretical and computational understanding evolves.
+2. **Native Reproduction:** Every grammatical system is formalized using its own primitive objects, rules, and native technical lexicon ($\mathcal{L}_{	ext{nat}}$). Traditions are neither ranked nor narrated as a teleological progression.
 3. **Foundational Axiomatization:** Every modeled system is constructed directly from its explicit axioms, inference rules, and domain-specific definitions prior to cross-system comparison.
 4. **Formedness-First Analysis:** Formedness is treated as an explicit mathematical structure ($\mathbf{\Omega}_{\mathcal{G}}$) rather than a uniform boolean predicate. Both witnesses of formedness and modes of unformedness are preserved as first-class objects.
 5. **Substrate Independence:** Every specification is defined strictly by its mathematical signature, rules, and formedness space, decoupled from any particular computational or proof-theoretic host substrate.
