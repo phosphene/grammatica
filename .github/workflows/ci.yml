@@ -40,5 +40,5 @@ jobs:
       with:
         babashka-version: '1.13.229'
 
-    - name: Run Babashka test task
-      run: bb test
+    - name: Run Babashka test runner
+      run: bb -m phosphene.grammatica.runner
