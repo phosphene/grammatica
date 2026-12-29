@@ -1,0 +1,6 @@
+{:paths ["src" "test"]
+ :deps {org.clojure/spec.alpha {:mvn/version "0.5.238"}}
+ :tasks
+ {:run-tests {:doc "Run grammatica test runner via Babashka"
+              :task (do (require 'phosphene.grammatica.runner)
+                        ((resolve 'phosphene.grammatica.runner/-main)))}}}
