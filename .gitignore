@@ -1,0 +1,54 @@
+# Clojure & JVM Artifacts
+target/
+classes/
+checkouts/
+pom.xml
+pom.xml.asc
+*.jar
+*.class
+.cpcache/
+.clj-kondo/
+.lsp/
+.calva/
+.nrepl-port
+.shadow-cljs/
+.lein-deps-sum
+.lein-repl-history
+.lein-plugins/
+.lein-failures
+
+# Lean 4 / Lake Build Artifacts
+.lake/
+lake-packages/
+build/
+*.olean
+*.ilean
+*.c
+
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+.mypy_cache/
+dist/
+*.egg-info/
+
+# Operating System & Editor Scratchpads
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Local Platform State & Logs
+*.log
+.openclaw/
