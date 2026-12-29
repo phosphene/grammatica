@@ -2,7 +2,7 @@
 
 **Grammar formalization and structures of formedness.**
 
-`phosphene/grammatica` is a formal modeling environment devoted to the mathematical formalization of grammatical systems and the investigation of the structures of *formedness* that define them, in the broadest sense—spanning natural-language grammars, formal language theories, logical and type-theoretic calculi, constraint and optimality systems, stochastic and nonparametric Bayesian models, and neural sequence architectures.
+`phosphene/grammatica` is an open research and modeling environment devoted to the mathematical formalization of grammatical systems and the empirical investigation of the structures of *formedness* that define them. Spanning natural-language grammars, formal language theories, logical and type-theoretic calculi, constraint and optimality systems, stochastic and nonparametric Bayesian models, and neural sequence architectures, all abstractions within this repository are explicitly formulated as provisional research hypotheses designed to be tested, falsified, and refined over time.
 
 It completes the structural tetrad of the Phosphene platform alongside `phosphene/syntagma`, `phosphene/paradigma`, and `phosphene/seme`:
 
@@ -54,15 +54,15 @@ Rather than collapsing distinct grammatical traditions onto a single hierarchy, 
 
 ### 2.3 Proof-Theoretic & Type-Theoretic Formedness
 * **Structure of $\mathbf{\Omega}_{\mathcal{G}}$:** Cut-free sequent proof objects ($\Gamma \vdash C$), typed $\lambda$-terms (Curry–Howard witnesses), homomorphic valuations in Higher-Order Intensional Logic ($\text{IL}$), linear $\lambda$-morphisms, and convergent interface pairs $(\text{SM}, \text{CI})$.
-* **Defining Mechanisms:** Residuated slash calculi ($\mathbf{L}, \mathbf{NL}\diamond_{\mathcal{R}}$), bounded combinatory rules ($\mathbf{B}, \mathbf{B}_\times, \mathbf{T}, \mathbf{S}$), algebra homomorphisms $g : \mathcal{A}_{\text{Syn}} \to \mathcal{A}_{\text{IL}}$, linear implication ($\multimap$) in Abstract Categorial Grammars and Glue Semantics ($\text{MILL}$), and feature-checking $\operatorname{Merge}/\operatorname{Move}$ under the Shortest Move Constraint (SMC) and Phase Impenetrability Condition (PIC).
+* **Defining Mechanisms:** Residuated slash calculi ($\mathbf{L}, \mathbf{NL}\lozenge_{\mathcal{R}}$), bounded combinatory rules ($\mathbf{B}, \mathbf{B}_\times, \mathbf{T}, \mathbf{S}$), algebra homomorphisms $g : \mathcal{A}_{\text{Syn}} \to \mathcal{A}_{\text{IL}}$, linear implication ($\multimap$) in Abstract Categorial Grammars and Glue Semantics ($\text{MILL}$), and feature-checking $\mathrm{Merge}/\mathrm{Move}$ under the Shortest Move Constraint (SMC) and Phase Impenetrability Condition (PIC).
 * **Representative Systems:** Lambek Calculus, Multimodal Type-Logical Grammar, Montague Grammar (*UG* / *PTQ*), Combinatory Categorial Grammar (CCG), Abstract Categorial Grammars (ACG), Minimalist Program (BPS), Stabler's Minimalist Grammars.
 * **Failure Modes:** Non-derivability in the sequent calculus, type mismatch, linear resource excess or deficit, SMC violation, or derivational *crash* (unvalued/uninterpretable features surviving Transfer).
 
 ### 2.4 Order-Theoretic, Constraint, & Optimality Formedness
 * **Structure of $\mathbf{\Omega}_{\mathcal{G}}$:** Bounded complete partial orders (BCPOs) of typed feature structures under subsumption ($\sqsubseteq$) and unification ($\sqcup$), and minimal elements under lexicographic harmonic orderings ($\succ_{\mathcal{H}}$).
-* **Defining Mechanisms:** Appropriateness signatures $(\text{Type}, \sqsubseteq, \text{Feat}, \text{Approp})$, reentrant structure-sharing, simultaneous principle satisfaction (HFP, Valence, ID Schemata), and parallel candidate competition $\operatorname{EVAL}(I)$ over strictly ranked violable constraints ($\operatorname{CON}, \gg$).
+* **Defining Mechanisms:** Appropriateness signatures $(\text{Type}, \sqsubseteq, \text{Feat}, \text{Approp})$, reentrant structure-sharing, simultaneous principle satisfaction (HFP, Valence, ID Schemata), and parallel candidate competition $\mathrm{EVAL}(I)$ over strictly ranked violable constraints ($\mathrm{CON}, \gg$).
 * **Representative Systems:** Carpenter's Logic of Typed Feature Structures, Head-Driven Phrase Structure Grammar (HPSG), Optimality Theory (OT).
-* **Failure Modes:** Unification clash ($\top$, inconsistency), failure of sort-resolution or total well-typing, or harmonic suboptimality ($\exists o' \in \operatorname{GEN}(I),\; o' \succ_{\mathcal{H}} o$).
+* **Failure Modes:** Unification clash ($\top$, inconsistency), failure of sort-resolution or total well-typing, or harmonic suboptimality ($\exists o' \in \mathrm{GEN}(I),\; o' \succ_{\mathcal{H}} o$).
 
 ### 2.5 Algebraic & Derivative Formedness
 * **Structure of $\mathbf{\Omega}_{\mathcal{G}}$:** Formal power series in $\mathbb{N}\langle\!\langle \Sigma^* \rangle\!\rangle$ or general semirings $\mathcal{S} = (K, \oplus, \otimes, \bar{0}, \bar{1})$, and deterministic iterated derivative trajectories terminating in nullability ($\nu(D_{\vec{r}}(E)) = \varepsilon$).
@@ -72,13 +72,13 @@ Rather than collapsing distinct grammatical traditions onto a single hierarchy, 
 
 ### 2.6 Measure-Theoretic & Probabilistic Formedness
 * **Structure of $\mathbf{\Omega}_{\mathcal{G}}$:** Graded valuations in $[0, 1]$ or $\mathbb{R}_{\ge 0}$, tight probability measures over $\Sigma^*$ ($\sum_{x \in \Sigma^*} P(x) = 1$), posterior distributions over latent derivation forests, and globally normalized exponential families.
-* **Defining Mechanisms:** Semiring inside/outside summation, Booth–Thompson spectral radius condition ($\rho(M) < 1$) and Chi's MLE tightness theorem, nonparametric Pitman–Yor Process ($\operatorname{PY}(a, b, H)$) subtree caching, and log-linear partition functions $Z_\theta(x)$ over constrained structural supports $\mathcal{Y}(x)$.
+* **Defining Mechanisms:** Semiring inside/outside summation, Booth–Thompson spectral radius condition ($\rho(M) < 1$) and Chi's MLE tightness theorem, nonparametric Pitman–Yor Process ($\mathrm{PY}(a, b, H)$) subtree caching, and log-linear partition functions $Z_\theta(x)$ over constrained structural supports $\mathcal{Y}(x)$.
 * **Representative Systems:** Probabilistic Context-Free Grammars (PCFGs), Data-Oriented Parsing (DOP), Adaptor Grammars, Stochastic Attribute-Value Grammars (SAVG), Conditional Random Field (CRF) Grammars.
 * **Failure Modes:** Zero support ($P(x) = 0$), improper/non-tight probability mass leakage to infinite derivations ($\sum_{x \in \Sigma^*} P(x) < 1$), or divergent partition function ($Z_\theta = \infty$).
 
 ### 2.7 Circuit-Theoretic & Continuous Geometric Formedness
-* **Structure of $\mathbf{\Omega}_{\mathcal{G}}$:** Continuous autoregressive log-likelihoods $\log P_\theta(w \cdot \textsc{eos})$ and token-level surprisal $S(w_t \mid w_{<t})$, uniform circuit-complexity acceptance classes ($\mathsf{AC}^0, \mathsf{TC}^0$), temporal counting logic (C-RASP), and linearly recoverable metric subspaces in $\mathbb{R}^d$.
-* **Defining Mechanisms:** Parameterized multi-head self-attention transducers under specified precision regimes (UHAT, AHAT, log-precision softmax), autoregressive tightness over $\Sigma^* \cdot \textsc{eos}$, and low-rank Mahalanobis structural probes $d_B(h_i, h_j)^2$.
+* **Structure of $\mathbf{\Omega}_{\mathcal{G}}$:** Continuous autoregressive log-likelihoods $\log P_\theta(w \cdot \mathrm{eos})$ and token-level surprisal $S(w_t \mid w_{<t})$, uniform circuit-complexity acceptance classes ($\mathsf{AC}^0, \mathsf{TC}^0$), temporal counting logic (C-RASP), and linearly recoverable metric subspaces in $\mathbb{R}^d$.
+* **Defining Mechanisms:** Parameterized multi-head self-attention transducers under specified precision regimes (UHAT, AHAT, log-precision softmax), autoregressive tightness over $\Sigma^* \cdot \mathrm{eos}$, and low-rank Mahalanobis structural probes $d_B(h_i, h_j)^2$.
 * **Representative Systems:** Autoregressive Neural Language Models, Transformer Sequence Transducers, RASP / C-RASP Formalisms, Structural Probing Models.
 * **Failure Modes:** Non-tightness (probability mass leaked to $\Sigma^\omega$), circuit-class non-expressibility (e.g., $\text{PARITY}$, unbounded $\text{DYCK}_2$, or $A_5$-word problems under fixed depth), or minimal-pair surprisal inversion.
 
@@ -108,16 +108,16 @@ Rather than collapsing distinct grammatical traditions onto a single hierarchy, 
 ## 4. Methodological Principles
 
 1. **Native Reproduction:** Every grammatical system is formalized using its own primitive objects, rules, and native technical lexicon ($\mathcal{L}_{\text{nat}}$). Traditions are neither ranked nor narrated as a teleological progression.
-2. **Foundational Axiomatization:** Every modeled system is constructed directly from its explicit axioms, inference rules, and domain-specific definitions prior to cross-system comparison.
-3. **Formedness-First Analysis:** Formedness is treated as an explicit mathematical structure ($\mathbf{\Omega}_{\mathcal{G}}$) rather than a uniform boolean predicate. Both witnesses of formedness and modes of unformedness are preserved as first-class objects.
-4. **Substrate Independence:** Every specification is defined strictly by its mathematical signature, rules, and formedness space, decoupled from any particular computational or proof-theoretic host substrate.
-5. **Scope & Depth:** Pre-modern and early structuralist traditions are preserved as formal reference systems, while primary formalization depth concentrates on modern and contemporary mathematical grammars: generative/minimalist, categorial/Montague/ACG, unification/optimality, mildly context-sensitive, stochastic/Bayesian, and neural/circuit-theoretic architectures.
+3. **Foundational Axiomatization:** Every modeled system is constructed directly from its explicit axioms, inference rules, and domain-specific definitions prior to cross-system comparison.
+4. **Formedness-First Analysis:** Formedness is treated as an explicit mathematical structure ($\mathbf{\Omega}_{\mathcal{G}}$) rather than a uniform boolean predicate. Both witnesses of formedness and modes of unformedness are preserved as first-class objects.
+5. **Substrate Independence:** Every specification is defined strictly by its mathematical signature, rules, and formedness space, decoupled from any particular computational or proof-theoretic host substrate.
+6. **Scope & Depth:** Pre-modern and early structuralist traditions are preserved as formal reference systems, while primary formalization depth concentrates on modern and contemporary mathematical grammars: generative/minimalist, categorial/Montague/ACG, unification/optimality, mildly context-sensitive, stochastic/Bayesian, and neural/circuit-theoretic architectures.
 
 ---
 
 ## 5. Deductive Modeling & Verification Substrates: Clojure and Lean 4
 
-To realize the mandate of formal grammar formalization and structures of formedness without sacrificing computational executability or mathematical certainty, `phosphene/grammatica` pairs two complementary deductive environments:
+To support rigorous research and iterative refinement without sacrificing computational executability or mathematical certainty, `phosphene/grammatica` pairs two complementary deductive environments:
 
 ### 5.1 Clojure (JVM & Babashka): Executable Deductive Modeling
 * **Role:** Dynamic symbolic manipulation, sequence grammar execution, generative property testing, and runtime verification.
@@ -125,7 +125,7 @@ To realize the mandate of formal grammar formalization and structures of formedn
 * **Sense versus Presence Decomplection:** Attributes carry sovereign global intensional identity registered under namespaced keywords (`s/def`). Open-world maps (`s/keys`) represent carrier objects without rigid class complection.
 * **Brzozowski Derivative Sequence Parsers:** Sequences of open referents are evaluated via symbolic differentiation over infinite alphabets of Turing-complete predicates (`s/cat`, `s/alt`, `s/*`), transforming grammars element-by-element without static state-table bounds.
 * **Proof-Carrying Parse Witnesses:** Conformance produces structured witness ASTs (`:witness/valid?`, `:witness/parsed`, `:witness/anatomy`) preserving native failure localizations rather than discarding insight into boolean flags.
-* **Generative Falsification:** Dual-mode property testing (`clojure.spec.test.alpha/check` and `test.check`) synthesizes separating boundary specimens to isolate structural chiasms.
+* **Generative Falsification:** Dual-mode property testing (`clojure.spec.test.alpha/check` and `test.check`) synthesizes separating boundary specimens to isolate structural chiasms and refine provisional abstractions.
 
 ### 5.2 Lean 4: Machine-Checked Proofs & Kernel-Verified Formedness
 * **Role:** Foundational formalization, constructive proof objects, and machine-checked metatheory.
@@ -142,7 +142,7 @@ To realize the mandate of formal grammar formalization and structures of formedn
 When two grammatical systems $\mathcal{G}_A$ and $\mathcal{G}_B$ act over a shared empirical domain $\mathcal{X}$, comparison is strictly structural and descriptive:
 
 1. **Weak Generative Capacity:** Comparison of accepted or positively supported string sets $L(\mathcal{G}_A)$ and $L(\mathcal{G}_B)$.
-2. **Strong Generative Capacity:** Structural correspondence or divergence between witness spaces $\operatorname{Der}_{\mathcal{G}_A}(x)$ and $\operatorname{Der}_{\mathcal{G}_B}(x)$.
+2. **Strong Generative Capacity:** Structural correspondence or divergence between witness spaces $\mathrm{Der}_{\mathcal{G}_A}(x)$ and $\mathrm{Der}_{\mathcal{G}_B}(x)$.
 3. **Cross-Grammar Commutator ($\left[\mathcal{G}_A, \mathcal{G}_B\right]$):** Joint evaluation of $\mathcal{G}_A$ and $\mathcal{G}_B$ on a shared object $x \in \mathcal{X}$, partitioning $\mathcal{X}$ into admissibility regimes ($\text{both}$, $\mathcal{G}_A\text{-only}$, $\mathcal{G}_B\text{-only}$, $\text{neither}$) and recording structural divergence $\Delta_{\text{struct}}(x)$ without privileging either formalism.
 4. **Metatheoretic Properties:** Membership decidability, termination and confluence, semilinearity, measure-theoretic tightness ($\sum_w P(w) = 1$), circuit complexity ($\mathsf{AC}^0, \mathsf{TC}^0$), and asymptotic parsing complexity.
 
