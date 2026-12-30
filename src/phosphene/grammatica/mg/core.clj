@@ -64,12 +64,13 @@
 (s/def :mg/moving (s/coll-of :mg/moving-chain :kind vector?))
 (s/def :mg/derivation map?)
 
-(s/def :mg/expression
-  (s/keys :req-un [:mg/head-chain :mg/moving :mg/derivation]
-          :opt [:mg/head]))
-
 ;; Canonical helper to access head whether nested or flat
 (defn get-head [e] (or (:head e) (:head-chain e)))
+
+(s/def :mg/expression
+  (s/and (s/keys :req-un [:mg/moving :mg/derivation])
+         (fn [e] (or (contains? e :head) (contains? e :head-chain)))
+         (fn [e] (s/valid? :mg/head-chain (get-head e)))))
 
 ;; ============================================================================
 ;; 3. THE SHORTEST MOVE CONSTRAINT (SMC) AS AN ACTIVE SPECIFICATION
